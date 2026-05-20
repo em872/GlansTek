@@ -1,0 +1,69 @@
+﻿<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prislista | Glanstek Skåne Studio AB</title>
+  <meta name="description" content="Prislista för bilrekond hos Glanstek Skåne Studio AB." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Sora:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="logo">Glanstek <span>Skåne</span></a>
+      <nav>
+        <a href="/">Hem</a>
+        <a href="/tjanster.html">Tjänster</a>
+        <a class="active" href="/prislista.html">Prislista</a>
+        <a href="/om.html">Om oss</a>
+        <a href="/kontakt.html">Kontakt</a>
+      </nav>
+      <button class="btn btn-primary js-book-btn" type="button">Boka Nu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section-muted">
+      <div class="container">
+        <h1>Prislista</h1>
+        <div class="price-grid">
+          <div class="price-item">
+            <span>Lackskydd 12 månader (personbil)</span>
+            <strong>3 500 kr</strong>
+          </div>
+          <div class="price-item">
+            <span>Helrekond personbil</span>
+            <strong>4 000 kr</strong>
+          </div>
+          <div class="price-item">
+            <span>Keramiskt lackskydd 24 månader</span>
+            <strong>6 000 kr</strong>
+          </div>
+          <div class="price-item">
+            <span>Glasförsegling</span>
+            <strong>500 kr</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Glanstek Skåne Studio AB. Alla rättigheter förbehållna.</p>
+    </div>
+  </footer>
+
+  <div id="booking-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-panel">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Stäng bokningsfönster">×</button>
+      <div id="bookd-widget-bd1f2c21"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

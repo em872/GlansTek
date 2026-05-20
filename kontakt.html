@@ -1,0 +1,62 @@
+﻿<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontakt | Glanstek Skåne Studio AB</title>
+  <meta name="description" content="Kontakta Glanstek Skåne Studio AB för bilrekond och bokning i Skåne." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Sora:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="logo">Glanstek <span>Skåne</span></a>
+      <nav>
+        <a href="/">Hem</a>
+        <a href="/tjanster.html">Tjänster</a>
+        <a href="/prislista.html">Prislista</a>
+        <a href="/om.html">Om oss</a>
+        <a class="active" href="/kontakt.html">Kontakt</a>
+      </nav>
+      <button class="btn btn-primary js-book-btn" type="button">Boka Nu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container contact-grid">
+        <div>
+          <h1>Kontakt</h1>
+          <p><strong>Adress:</strong> Skåne</p>
+          <p><strong>Öppettider:</strong> 07:00 - 16:00</p>
+          <p><strong>E-post:</strong> <a href="mailto:info@glanstek.se">info@glanstek.se</a></p>
+          <p><strong>Telefon:</strong> <a href="tel:0700000000">070-000 00 00</a></p>
+        </div>
+        <div class="contact-cta">
+          <h3>Redo att boka?</h3>
+          <p>Klicka nedan för att öppna bokningen.</p>
+          <button class="btn btn-primary js-book-btn" type="button">Boka Nu</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Glanstek Skåne Studio AB. Alla rättigheter förbehållna.</p>
+    </div>
+  </footer>
+
+  <div id="booking-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-panel">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Stäng bokningsfönster">×</button>
+      <div id="bookd-widget-bd1f2c21"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
